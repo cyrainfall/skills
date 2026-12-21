@@ -1,0 +1,5 @@
+interface:
+  display_name: "转成问卷（To Questionnaire）"
+  short_description: "把要问的问题前置整理成一份文档，供别人作答"
+policy:
+  allow_implicit_invocation: false

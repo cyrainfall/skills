@@ -1,0 +1,5 @@
+interface:
+  display_name: "追问我（Grill Me）"
+  short_description: "通过访谈（grill）打磨一份计划"
+policy:
+  allow_implicit_invocation: false

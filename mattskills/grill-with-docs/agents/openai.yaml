@@ -1,0 +1,5 @@
+interface:
+  display_name: "带文档追问（Grill with Docs）"
+  short_description: "追问（grill）一个设计并写出它的文档"
+policy:
+  allow_implicit_invocation: false
