@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.2.0"
+  },
+  "generated_on": "2026-12-21",
+  "extraction_mode": "text",
+  "total_sources": 1,
+  "sources": [
+    {
+      "filename": "系统之美 (湛庐文化•财富汇).epub",
+      "sha256": "010f3832736bf1e00ff024968f13bc0bc08aa7d096845195cd5da1d263e63b57",
+      "format": "epub",
+      "extraction_method": "ebooklib"
+    }
+  ]
+}
